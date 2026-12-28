@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rafael Souza — Site Reliability Engineer | Cloud &amp; DevOps</title>
+  <meta
+    name="description"
+    content="Portfólio profissional de Rafael Souza — Site Reliability Engineer (SRE), Cloud &amp; DevOps Engineer com experiência em AWS, Kubernetes, Terraform, CI/CD e Observabilidade."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Rafael Souza">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">rafael<span class="accent">.souza</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#about" data-i18n="nav.about">Sobre</a>
+        <a href="#experience" data-i18n="nav.experience">Experiência</a>
+        <a href="#stack" data-i18n="nav.stack">Stack &amp; Skills</a>
+        <a href="#education" data-i18n="nav.education">Formação</a>
+        <a href="#contact" data-i18n="nav.contact">Contato</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button
+            type="button"
+            class="lang-btn active"
+            data-lang="pt-BR"
+            aria-pressed="true"
+          >
+            PT-BR
+          </button>
+          <button
+            type="button"
+            class="lang-btn"
+            data-lang="en"
+            aria-pressed="false"
+          >
+            EN
+          </button>
+        </div>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Alternar tema"
+          title="Alternar tema claro/escuro"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#about" data-i18n="nav.about">Sobre</a>
+      <a href="#experience" data-i18n="nav.experience">Experiência</a>
+      <a href="#stack" data-i18n="nav.stack">Stack &amp; Skills</a>
+      <a href="#education" data-i18n="nav.education">Formação</a>
+      <a href="#contact" data-i18n="nav.contact">Contato</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <div class="status-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span data-i18n="hero.badge">Site Reliability Engineer @ PagBank · Setor Bancário (BACEN)</span>
+        </div>
+
+        <h1 class="hero-title">Rafael Souza</h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">
+          Site Reliability Engineer (SRE) · Cloud &amp; DevOps Engineer
+        </p>
+
+        <p class="hero-lead" data-i18n="hero.lead">
+          4 anos de experiência construindo plataformas críticas confiáveis, escaláveis e observáveis em ambientes Cloud e Kubernetes, com vivência no setor bancário regulado pelo BACEN.
+        </p>
+
+        <div class="hero-meta">
+          <span class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            Campos dos Goytacazes, RJ
+          </span>
+          <span class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+            <span data-i18n="hero.english">Inglês: B2</span>
+          </span>
+        </div>
+
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary" data-i18n="hero.ctaContact">Entrar em contato</a>
+          <button type="button" class="btn btn-secondary" id="copy-email-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span data-i18n="hero.copyEmail">Copiar e-mail</span>
+          </button>
+          <a
+            href="https://www.linkedin.com/in/souzarafael98/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-ghost"
+            aria-label="LinkedIn"
+          >
+            LinkedIn ↗
+          </a>
+          <a
+            href="https://github.com/Rafael-Souza98"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-ghost"
+            aria-label="GitHub"
+          >
+            GitHub ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- Terminal / Telemetry Bento Card -->
+      <aside class="hero-card" aria-label="Resumo técnico">
+        <div class="terminal-bar">
+          <div class="terminal-dots" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <span class="terminal-title">sre-profile.yaml</span>
+          <span class="terminal-badge">LIVE</span>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric-box">
+            <span class="metric-value">4+</span>
+            <span class="metric-label" data-i18n="metrics.years">Anos em Cloud &amp; SRE</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-value accent-emerald">-50%</span>
+            <span class="metric-label" data-i18n="metrics.toil">Redução de toil (Jenkins)</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-value">BACEN</span>
+            <span class="metric-label" data-i18n="metrics.banking">Ambiente Bancário Regulado</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-value">3x</span>
+            <span class="metric-label" data-i18n="metrics.clouds">AWS · OCI · GCP</span>
+          </div>
+        </div>
+
+        <div class="terminal-snippet">
+          <div class="code-line"><span class="code-key">focus:</span> <span class="code-str" data-i18n="terminal.focus">[Reliability, Scalability, Observability]</span></div>
+          <div class="code-line"><span class="code-key">orchestration:</span> <span class="code-str">[Kubernetes, EKS, ECS]</span></div>
+          <div class="code-line"><span class="code-key">iac:</span> <span class="code-str">[Terraform, Boto3, Ansible]</span></div>
+          <div class="code-line"><span class="code-key">learning:</span> <span class="code-str" data-i18n="terminal.learning">[K8s, Software Architecture, AI]</span></div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- About / Resumo Profissional -->
+    <section id="about" class="section">
+      <div class="section-header">
+        <span class="section-eyebrow" data-i18n="about.eyebrow">01 / Perfil</span>
+        <h2 class="section-title" data-i18n="about.title">Resumo Profissional</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="card about-card">
+          <p data-i18n="about.p1">
+            Atuo como Site Reliability Engineer (SRE) no PagBank / PagSeguro, com experiência em ambientes cloud e automação de infraestrutura. Possuo vivência em ambientes voltados para o setor bancário e regulados pelo BACEN. Minha atuação é focada em confiabilidade, escalabilidade, observabilidade e melhoria contínua de plataformas críticas em produção.
+          </p>
+          <p data-i18n="about.p2">
+            Tenho sólida experiência com arquitetura em nuvem, infraestrutura como código, pipelines de CI/CD e observabilidade, contribuindo para aumentar a disponibilidade dos serviços e reduzir o tempo de resposta a incidentes.
+          </p>
+          <p data-i18n="about.p3">
+            Atualmente, estou aprofundando meus conhecimentos em Kubernetes, Arquitetura de Software e Inteligência Artificial, com foco em aplicar esses conceitos na construção de plataformas mais resilientes e eficientes.
+          </p>
+          <p class="about-closing" data-i18n="about.p4">
+            Busco constantemente novos desafios que me permitam evoluir tecnicamente e gerar impacto por meio de soluções confiáveis, automatizadas e escaláveis.
+          </p>
+        </div>
+
+        <div class="card focus-card">
+          <h3 class="card-subtitle" data-i18n="about.focusTitle">Foco Atual</h3>
+          <ul class="focus-list">
+            <li>
+              <span class="focus-tag">Kubernetes</span>
+              <span data-i18n="about.focusK8s">Gerenciamento de clusters on-premises e EKS</span>
+            </li>
+            <li>
+              <span class="focus-tag" data-i18n="about.focusArchTag">Arquitetura de Software</span>
+              <span data-i18n="about.focusArchDesc">Plataformas mais resilientes e escaláveis</span>
+            </li>
+            <li>
+              <span class="focus-tag" data-i18n="about.focusAiTag">Inteligência Artificial</span>
+              <span data-i18n="about.focusAiDesc">Aplicação prática em engenharia de plataforma</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Experience -->
+    <section id="experience" class="section">
+      <div class="section-header">
+        <span class="section-eyebrow" data-i18n="exp.eyebrow">02 / Trajetória</span>
+        <h2 class="section-title" data-i18n="exp.title">Experiência Profissional</h2>
+      </div>
+
+      <div class="timeline">
+        <!-- PagBank -->
+        <article class="timeline-item card">
+          <div class="timeline-header">
+            <div>
+              <div class="company-row">
+                <h3 class="role-title">Site Reliability Engineer</h3>
+                <span class="badge badge-live" data-i18n="exp.current">Atual</span>
+              </div>
+              <p class="company-name">PagBank / PagSeguro</p>
+            </div>
+            <span class="period-pill" data-i18n="exp.pagbank.period">06/2025 – Até o momento</span>
+          </div>
+          <ul class="bullet-list" id="exp-pagbank-list"></ul>
+        </article>
+
+        <!-- E-Core Infra Analyst I -->
+        <article class="timeline-item card">
+          <div class="timeline-header">
+            <div>
+              <h3 class="role-title">Infrastructure Analyst I</h3>
+              <p class="company-name">e-Core</p>
+            </div>
+            <span class="period-pill">05/2024 – 06/2025</span>
+          </div>
+          <ul class="bullet-list" id="exp-ecore-analyst-list"></ul>
+        </article>
+
+        <!-- E-Core Intern -->
+        <article class="timeline-item card">
+          <div class="timeline-header">
+            <div>
+              <h3 class="role-title" data-i18n="exp.intern.role">Estagiário DevOps</h3>
+              <p class="company-name">e-Core</p>
+            </div>
+            <span class="period-pill">01/2023 – 05/2024</span>
+          </div>
+          <ul class="bullet-list" id="exp-ecore-intern-list"></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Stack & Hard Skills -->
+    <section id="stack" class="section">
+      <div class="section-header">
+        <span class="section-eyebrow" data-i18n="stack.eyebrow">03 / Tecnologias</span>
+        <h2 class="section-title" data-i18n="stack.title">Minha Stack &amp; Habilidades Técnicas</h2>
+      </div>
+
+      <div class="bento-grid" id="stack-grid"></div>
+
+      <div class="card hard-skills-card">
+        <h3 class="card-subtitle" data-i18n="stack.hardSkillsTitle">Habilidades Técnicas</h3>
+        <ul class="skills-checklist" id="hard-skills-list"></ul>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section id="education" class="section">
+      <div class="section-header">
+        <span class="section-eyebrow" data-i18n="edu.eyebrow">04 / Credenciais</span>
+        <h2 class="section-title" data-i18n="edu.title">Formação Acadêmica &amp; Certificações</h2>
+      </div>
+
+      <div class="edu-grid">
+        <div class="card edu-card">
+          <span class="card-eyebrow" data-i18n="edu.academicLabel">Formação Acadêmica</span>
+          <h3 class="edu-degree" data-i18n="edu.degree">Análise e Desenvolvimento de Sistemas</h3>
+          <p class="edu-school" data-i18n="edu.school">
+            Universidade Cruzeiro do Sul · Curso Superior de Tecnologia (CST)
+          </p>
+          <span class="period-pill">2022 – 2024</span>
+        </div>
+
+        <div class="card certs-card">
+          <span class="card-eyebrow" data-i18n="edu.certsLabel">Certificações</span>
+          <ul class="certs-list" id="certs-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="section-header">
+        <span class="section-eyebrow" data-i18n="contact.eyebrow">05 / Conexão</span>
+        <h2 class="section-title" data-i18n="contact.title">Contato</h2>
+        <p class="section-desc" data-i18n="contact.desc">
+          Aberto a conversas sobre engenharia de confiabilidade, arquitetura cloud, automação e novos desafios técnicos.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <a href="mailto:faelsos98@gmail.com" class="card contact-card">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">faelsos98@gmail.com</span>
+        </a>
+
+        <a href="tel:+5522998931527" class="card contact-card">
+          <span class="contact-label" data-i18n="contact.phone">Telefone</span>
+          <span class="contact-value">(22) 99893-1527</span>
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/souzarafael98/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="card contact-card"
+        >
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">in/souzarafael98 ↗</span>
+        </a>
+
+        <a
+          href="https://github.com/Rafael-Souza98"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="card contact-card"
+        >
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">@Rafael-Souza98 ↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>
+        © <span id="year">2026</span> Rafael Souza ·
+        <span data-i18n="footer.location">Campos dos Goytacazes, RJ — Brasil</span>
+      </p>
+      <p class="footer-note" data-i18n="footer.built">
+        Site Reliability Engineer · Cloud &amp; DevOps
+      </p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
