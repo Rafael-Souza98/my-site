@@ -12,7 +12,6 @@ const I18N = {
       badge: "Site Reliability Engineer @ PagBank · Setor Bancário (BACEN)",
       subtitle: "Site Reliability Engineer (SRE) · Cloud & DevOps Engineer",
       lead: "4 anos de experiência construindo plataformas críticas confiáveis, escaláveis e observáveis em ambientes Cloud e Kubernetes, com vivência no setor bancário regulado pelo BACEN.",
-      english: "Inglês: B2",
       ctaContact: "Entrar em contato",
       copyEmail: "Copiar e-mail",
       emailCopied: "E-mail copiado: faelsos98@gmail.com",
@@ -25,21 +24,21 @@ const I18N = {
     },
     terminal: {
       focus: "[Confiabilidade, Escalabilidade, Observabilidade]",
-      learning: "[K8s, Arquitetura de Software, IA]",
+      learning: "[K8s, System Design, IA]",
     },
     about: {
       eyebrow: "01 / Perfil",
       title: "Resumo Profissional",
       p1: "Atuo como Site Reliability Engineer (SRE) no PagBank / PagSeguro, com experiência em ambientes cloud e automação de infraestrutura. Possuo vivência em ambientes voltados para o setor bancário e regulados pelo BACEN. Minha atuação é focada em confiabilidade, escalabilidade, observabilidade e melhoria contínua de plataformas críticas em produção.",
       p2: "Tenho sólida experiência com arquitetura em nuvem, infraestrutura como código, pipelines de CI/CD e observabilidade, contribuindo para aumentar a disponibilidade dos serviços e reduzir o tempo de resposta a incidentes.",
-      p3: "Atualmente, estou aprofundando meus conhecimentos em Kubernetes, Arquitetura de Software e Inteligência Artificial, com foco em aplicar esses conceitos na construção de plataformas mais resilientes e eficientes.",
+      p3: "Atualmente, estou aprofundando meus conhecimentos em Kubernetes, System Design, conceitos de Inteligência Artificial, MCP servers e outros assuntos relacionados a IA.",
       p4: "Busco constantemente novos desafios que me permitam evoluir tecnicamente e gerar impacto por meio de soluções confiáveis, automatizadas e escaláveis.",
       focusTitle: "Foco Atual",
-      focusK8s: "Gerenciamento de clusters on-premises e EKS",
-      focusArchTag: "Arquitetura de Software",
+      focusK8s: "Gerenciamento de aplicações em clusters on-premises e EKS",
+      focusArchTag: "System Design",
       focusArchDesc: "Plataformas mais resilientes e escaláveis",
       focusAiTag: "Inteligência Artificial",
-      focusAiDesc: "Aplicação prática em engenharia de plataforma",
+      focusAiDesc: "Aplicação prática em engenharia de plataforma e AI-assisted development",
     },
     exp: {
       eyebrow: "02 / Trajetória",
@@ -48,12 +47,12 @@ const I18N = {
       pagbank: {
         period: "06/2025 – Até o momento",
         bullets: [
-          "Criei e configurei pipelines e jobs no Jenkins que reduziram em 50% o toil do time de SREs;",
+          "Criei e configurei pipelines e jobs no Jenkins que reduziram em 80% o toil do time de SREs;",
           "Otimizei a criação de recursos na AWS refatorando código Terraform e padronizando a criação de diversos recursos;",
           "Melhorei a observabilidade do ambiente através da criação de alarmes no Grafana com métricas coletadas do Prometheus;",
           "Trabalhei no gerenciamento de aplicações em clusters Kubernetes on-premises e EKS;",
           "Trabalhei na melhoria do monitoramento de serviços de mensageria como IBMMQ, AWS SQS e RabbitMQ;",
-          "Trabalhei na automatização de patches em máquinas Windows utilizando Ansible.",
+          
         ],
       },
       ecoreAnalyst: {
@@ -84,7 +83,7 @@ const I18N = {
       categories: [
         {
           title: "Cloud Computing",
-          items: ["AWS", "OCI", "Google Cloud (básico)"],
+          items: ["AWS", "OCI", "Google Cloud"],
         },
         {
           title: "Infraestrutura como Código",
@@ -92,7 +91,7 @@ const I18N = {
         },
         {
           title: "Containers & Orquestração",
-          items: ["Kubernetes", "Amazon EKS", "Amazon ECS", "Helm", "Argo CD (básico)"],
+          items: ["Kubernetes", "Amazon EKS", "Amazon ECS", "Helm", "Argo CD", "Kyverno"],
         },
         {
           title: "CI/CD & Automação",
@@ -113,8 +112,12 @@ const I18N = {
           ],
         },
         {
-          title: "Sistemas & Idiomas",
-          items: ["Linux", "Windows", "Inglês B2"],
+          title: "Sistemas Operacionais",
+          items: ["Linux", "Windows"],
+        },
+        {
+          title: "AI-Assisted Development",
+          items: ["Kiro (Crew, IDE, CLI)", "GitHub Copilot"],
         },
       ],
       hardSkills: [
@@ -123,9 +126,11 @@ const I18N = {
         "Experiência em automação de infraestrutura usando Terraform;",
         "Proficiência em sistemas operacionais Linux e Windows;",
         "Experiência com orquestradores de contêineres — ECS e EKS;",
-        "Capacidade de administrar ambientes cloud — AWS, OCI e Google Cloud (básico);",
+        "Capacidade de administrar ambientes cloud — AWS, OCI e Google Cloud;",
         "Conhecimento em linguagens de programação como Python e JavaScript;",
-        "Conhecimentos em Kubernetes, Helm e ArgoCD (básico).",
+        "Conhecimentos em Kubernetes, Helm, ArgoCD e Kyverno;",
+        "Conhecimento prático em serviços de fila como RabbitMQ, Amazon SQS e IBMMQ (noções);",
+        "Uso diário de ferramentas de AI-assisted development como Kiro (Crew, IDE e CLI) e GitHub Copilot.",
       ],
     },
     edu: {
@@ -166,7 +171,6 @@ const I18N = {
       badge: "Site Reliability Engineer @ PagBank · Banking Sector (BACEN)",
       subtitle: "Site Reliability Engineer (SRE) · Cloud & DevOps Engineer",
       lead: "4 years of experience building reliable, scalable, and observable critical platforms across Cloud and Kubernetes environments, including banking platforms regulated by the Central Bank of Brazil (BACEN).",
-      english: "English: B2",
       ctaContact: "Get in touch",
       copyEmail: "Copy email",
       emailCopied: "Email copied: faelsos98@gmail.com",
@@ -179,21 +183,21 @@ const I18N = {
     },
     terminal: {
       focus: "[Reliability, Scalability, Observability]",
-      learning: "[K8s, Software Architecture, AI]",
+      learning: "[K8s, System Design, AI]",
     },
     about: {
       eyebrow: "01 / Profile",
       title: "Professional Summary",
       p1: "Professional with 4 years of experience as an SRE, Cloud Engineer, and DevOps Engineer. Currently working as a Site Reliability Engineer (SRE) at PagBank / PagSeguro, with experience in banking sector environments regulated by the Central Bank of Brazil (BACEN). My work focuses on reliability, scalability, observability, and continuous improvement of critical production platforms.",
       p2: "I have solid experience with cloud architecture, infrastructure as code, CI/CD pipelines, and observability, contributing to increased service availability and reduced incident response time.",
-      p3: "Currently, I am deepening my knowledge in Kubernetes, Software Architecture, and Artificial Intelligence, focusing on applying these concepts to build more resilient and efficient platforms.",
+      p3: "Currently, I am deepening my knowledge in Kubernetes, System Design, Artificial Intelligence concepts, MCP servers, and other AI-related topics.",
       p4: "I am constantly seeking new challenges that allow me to evolve technically and generate impact through reliable, automated, and scalable solutions.",
       focusTitle: "Current Focus",
-      focusK8s: "Application management in on-premises Kubernetes and EKS clusters",
-      focusArchTag: "Software Architecture",
+      focusK8s: "Application and Clusters management in on-premises Kubernetes and EKS clusters",
+      focusArchTag: "System Design",
       focusArchDesc: "Building more resilient and scalable platforms",
       focusAiTag: "Artificial Intelligence",
-      focusAiDesc: "Applying AI concepts to platform engineering",
+      focusAiDesc: "Applying AI to platform engineering and AI-assisted development",
     },
     exp: {
       eyebrow: "02 / Career",
@@ -202,12 +206,11 @@ const I18N = {
       pagbank: {
         period: "06/2025 – Present",
         bullets: [
-          "Created and configured pipelines and jobs in Jenkins that reduced the SRE team's toil by 50%;",
+          "Created and configured pipelines and jobs in Jenkins that reduced the SRE team's toil by 80%;",
           "Optimized resource creation in AWS by refactoring Terraform code and standardizing the creation of various resources;",
           "Improved environment observability by creating alarms in Grafana with metrics collected from Prometheus;",
           "Worked on application management in on-premises Kubernetes and EKS clusters;",
-          "Worked on improving the monitoring of messaging services such as IBMMQ, AWS SQS, and RabbitMQ;",
-          "Worked on automating patches on Windows machines using Ansible.",
+          "Worked on improving the monitoring of messaging services such as IBMMQ, AWS SQS, and RabbitMQ;"
         ],
       },
       ecoreAnalyst: {
@@ -238,15 +241,15 @@ const I18N = {
       categories: [
         {
           title: "Cloud Computing",
-          items: ["AWS", "OCI", "Google Cloud (basic)"],
+          items: ["AWS", "OCI", "Google Cloud"],
         },
         {
           title: "Infrastructure as Code",
-          items: ["Terraform", "AWS SDK for Python (Boto3)", "Ansible"],
+          items: ["Terraform and AWS SDK for Python (Boto3)"],
         },
         {
           title: "Containers & Orchestration",
-          items: ["Kubernetes", "Amazon EKS", "Amazon ECS", "Helm", "Argo CD (basic)"],
+          items: ["Kubernetes", "Amazon EKS", "Amazon ECS", "Helm", "Argo CD ", "Kyverno"],
         },
         {
           title: "CI/CD & Automation",
@@ -268,7 +271,11 @@ const I18N = {
         },
         {
           title: "Systems & Languages",
-          items: ["Linux", "Windows", "English B2"],
+          items: ["Linux", "Windows"],
+        },
+        {
+          title: "AI-Assisted Development",
+          items: ["Kiro (Crew, IDE, CLI)", "GitHub Copilot"],
         },
       ],
       hardSkills: [
@@ -277,9 +284,11 @@ const I18N = {
         "Experience in infrastructure automation using Terraform;",
         "Proficiency in Linux and Windows operating systems;",
         "Experience with container orchestrators — ECS and EKS;",
-        "Ability to manage cloud environments — AWS, OCI, and Google Cloud (basic);",
+        "Ability to manage cloud environments — AWS, OCI, and Google Cloud;",
         "Knowledge of programming languages such as Python and JavaScript;",
-        "Knowledge of Kubernetes, Helm, and ArgoCD (basic).",
+        "Knowledge of Kubernetes, Helm, and ArgoCD;",
+        "Practical knowledge of queue services such as RabbitMQ, Amazon SQS, and IBMMQ (familiarity);",
+        "Daily use of AI-assisted development tools such as Kiro (Crew, IDE, and CLI) and GitHub Copilot.",
       ],
     },
     edu: {
